@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Mi_Aplicacion</string>
+    <string name="imgLeft">Left_Arrow</string>
+    <string name="imgLogo">Logo</string>
+    <string name="tvTittle">Regístrate</string>
+    <string name="edtName">Nombre Completo</string>
+    <string name="edtPhone">Número de Celular</string>
+    <string name="edtMail">Correo Electrónico</string>
+    <string name="edtPassword">Contraseña</string>
+    <string name="checkbox">Para continuar acepta nuestras <u>Politicas de Privacidad</u></string>
+    <string name="btnNext">REGISTRAR</string>
+    <string name="tvHave">¿Ya tienes una cuenta? <font color="#FF8C00"><b>Ingresa</b></font></string>
+    <string name="imgLogo1">Logo</string>
+    <string name="tvTitulo">Bienvenido</string>
+    <string name="edtEmail1">Correo</string>
+    <string name="edtPassword1">Contraseña</string>
+    <string name="tvForgot"><u>¿Olvidaste tu Contraseña?</u></string>
+    <string name="btnLogin">INICIAR</string>
+    <string name="tvOr">Or</string>
+    <string name="tvRegister">"¿Aún no tienes cuenta? <font color="#FF8C00"><b>Regístrate</b></font>"</string>
+    <string name="tvVerification">Verificación</string>
+    <string name="imgVeri">Verification</string>
+    <string name="edtEmail2">Ingresa tu Correo</string>
+    <string name="btnSend">ENVIAR</string>
+    <string name="tvReset">Cambiar Contraseña</string>
+    <string name="imgReset">Reset Password</string>
+    <string name="edtPassword2">Contraseña</string>
+    <string name="edtPassword3">Confirmar Contraseña</string>
+    <string name="btnContinue">CONTINUA</string>
+    <string name="tvCapilla1">Capilla Nuestra Señora\nde Fátima</string>
+    <string name="imgView">Logo</string>
+    <string name="tvBienvenida">Bienvenido !!!</string>
+    <string name="btnIngresar">INGRESAR</string>
+</resources>
